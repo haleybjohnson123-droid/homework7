@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Reading Log</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main id="app" class="card">
+    <h1 id="main-heading">Daily Reading Log</h1>
+    <p id="status-message" class="status">Ready for today's reading session—click below to switch modes.</p>
+
+    <section class="controls">
+      <button id="toggle-mode-btn" type="button">Switch to Deep Focus</button>
+    </section>
+
+    <section class="controls">
+      <label for="palette-select">Card Palette:</label>
+      <select id="palette-select">
+        <option value="teal">Teal (Default)</option>
+        <option value="purple">Purple</option>
+        <option value="wine">Wine Red</option>
+      </select>
+
+      <label for="font-size-input">Note Font Size (px):</label>
+      <input id="font-size-input" type="number" min="14" max="32" value="16" />
+    </section>
+
+    <section class="list-section">
+      <h2>Today's Reading Entries</h2>
+      <form id="reading-form" class="reading-form">
+        <label for="reading-input" class="visually-hidden">Book title or pages read</label>
+        <input id="reading-input" type="text" placeholder="e.g., Dune — Ch. 4 (18 pages)" required />
+        <button type="submit">Log Entry</button>
+      </form>
+      <ul id="reading-list"></ul>
+    </section>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
